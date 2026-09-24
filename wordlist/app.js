@@ -379,6 +379,14 @@ function cleanSoundCloudUrl(url) {
         return `https://w.soundcloud.com/player/?url=${encodeURIComponent(url)}&color=C9952A&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false`;
     }
 
+    // Plain soundcloud.com permalink (e.g. https://soundcloud.com/user/track
+    // or, for a still-private track, https://soundcloud.com/user/track/s-XXXXX
+    // with its secret token appended). The widget resolves these directly,
+    // the same as it does the api.soundcloud.com form above.
+    if (url.includes('soundcloud.com/')) {
+        return `https://w.soundcloud.com/player/?url=${encodeURIComponent(url)}&color=C9952A&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false`;
+    }
+
     return url;
 }
 
