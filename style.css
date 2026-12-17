@@ -614,3 +614,47 @@ givebutter-widget {
         letter-spacing: 0.05em;
     }
 }
+
+/* RC5-C uses IPA text for the samples. Leave English and transcriptions alone. */
+@font-face {
+    font-family: "Miluk IPA";
+    src: url("rc5c/MilukIPA-Regular.woff2") format("woff2");
+    font-display: swap;
+}
+.miluk-script {
+    display: block;
+    font-family: "Miluk IPA", var(--font-serif);
+    font-feature-settings: "rlig" 1, "kern" 1;
+    font-synthesis: none;
+    font-weight: 400;
+    letter-spacing: normal;
+    line-height: 1.55;
+    color: var(--gold);
+}
+.miluk-title, .miluk-sounds { text-align: center; }
+.miluk-title { font-size: clamp(1.5rem, 4vw, 3rem); letter-spacing: .14em; }
+.miluk-title .miluk-script { font-size: min(21vw, 25vh, 12rem); }
+.miluk-sounds {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-block: 1px solid #584522;
+    padding: 1.25rem 0;
+    margin: 1.5rem 0;
+    font-size: 1.35rem;
+}
+.miluk-sounds .miluk-script { font-size: clamp(3.25rem, 12vw, 6.75rem); }
+.miluk-sounds small { display: block; font: .9rem/1.5 var(--font-sans); color: var(--gold-light); }
+.miluk-links { display: flex; flex-wrap: wrap; align-items: center; gap: .625rem 1.4rem; margin-bottom: 1.5rem; }
+#font a { color: var(--gold-light); text-underline-offset: .25em; }
+.miluk-links a { padding: .75rem 0; font: 600 1rem/1.35 var(--font-sans); }
+#font .miluk-links a:first-child {
+    color: var(--black);
+    background: var(--gold);
+    padding: .875rem 1.25rem;
+    border-radius: .3rem;
+    text-decoration: none;
+}
+#font a:hover { color: white; }
+#font .miluk-links a:first-child:hover { background: var(--gold-light); }
+#font a:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+#font kbd { color: var(--gold-light); font-size: 1em; }

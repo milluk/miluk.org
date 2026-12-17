@@ -28,7 +28,10 @@
     <section id="hero" class="hero">
         <div class="carousel">
             <div class="carousel-slide active">
-                <img src="./files/miluk-font-hero.png" alt="Miluk Font" class="hero-image">
+                <div class="miluk-title">
+                    <span class="miluk-script" aria-hidden="true">mɪlʊk</span>
+                    <span>Miluk</span>
+                </div>
             </div>
             <div class="carousel-slide">
                 <div class="hero-text">
@@ -96,9 +99,6 @@
 
     <!-- Section 5: The Miluk Font -->
     <section id="font" class="section">
-        <div class="section-header">
-            <img src="./files/miluk-font-section.png" alt="Miluk Font" class="header-image">
-        </div>
         <div class="section-content">
             <span class="section-label">The Writing System</span>
             <h2>The Miluk Font</h2>
@@ -106,11 +106,23 @@
             <p>Today, indigenous communities around the world and in the United States employ Western alphabets and notation as the primary way to represent their indigenous languages. While some communities have resisted this, like Sequoyah's Cherokee syllabary, I still wanted a script that was indigenous-first, not Western-based.</p>
             <p>The Miluk font, in this regard, is most like Hangul, the Korean writing system, in that it attempts to represent how the sounds appear using linguistic ideas of point of articulation and method of articulation.</p>
 
-            <h3>How it works</h3>
-            <p>The environment for point and method of articulation is represented best by the /h/ sound in the Miluk font. The Miluk "h" is the shape of the mouth facing to the right, without other baggage. It is the most open, most basic sound the mouth makes, and the glyph reflects that.</p>
-            <p>To make a /b/ or a /p/ sound, you add lips to the mouth, because the lips come together. The only difference between the two is that /p/ has a dot above and /b/ has a dot below. In linguistic terms, a dot above means unvoiced. A dot below means voiced, since the voicing comes from the throat, below.</p>
-            <p>Every character in the Miluk font follows this logic. The glyphs are not arbitrary symbols assigned to sounds. They are pictures of what the mouth is doing, organized by a consistent system of dots and strokes that encode voicing, aspiration, and manner of articulation.</p>
-            <p class="note">The font is currently used in image form on this site. A full Unicode conversion is planned, which will allow Miluk to be typed, searched, and shared digitally - a step toward the language living not only in speech but in text.</p>
+            <h3>How to read a sound</h3>
+            <p>Start with /h/. Its outline shows the roof of the mouth, facing right. Now bring the lips together for /p/. For /b/, keep the same lips and add your voice.</p>
+            <div class="miluk-sounds">
+                <div><span class="miluk-script" aria-hidden="true">h</span>/h/<small>Open mouth</small></div>
+                <div><span class="miluk-script" aria-hidden="true">p</span>/p/<small>Lips together</small></div>
+                <div><span class="miluk-script" aria-hidden="true">b</span>/b/<small>Voice added</small></div>
+            </div>
+            <p>Rest two fingers lightly on your throat. Say “pa” and then “ba.” Can you feel when the buzzing starts? Look for the lower dot on /b/.</p>
+            <h3>Try the Miluk font</h3>
+            <p>In the viewer, choose Keyboard keys and type <kbd>mIlUk</kbd> with a capital I and U. See how the small vowels tuck in after each consonant. Then try <kbd>2026</kbd> or <kbd>3.14</kbd> to see Miluk numbers.</p>
+            <p><a href="numerals/index.html">Explore Miluk numerals and the multiplication primer →</a></p>
+            <div class="miluk-links">
+                <a href="rc5c/Try.html">Open the viewer <span aria-hidden="true">→</span></a>
+                <a href="rc5c/Keyboard-guide.html">Keyboard guide</a>
+                <a href="rc5c/Miluk-RC5-C.zip" download>Download fonts (ZIP)</a>
+            </div>
+            <p class="note">The viewer works without installing a font. The RC5-C download includes Miluk, Miluk IPA and Miluk Native. Keep a copy of your original text. Readers need the matching font to see Miluk numerals and Native text. <a href="rc5c/OFL.txt">Open Font License</a></p>
         </div>
     </section>
 
