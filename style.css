@@ -615,15 +615,15 @@ givebutter-widget {
     }
 }
 
-/* RC5-C uses IPA text for the samples. Leave English and transcriptions alone. */
+/* RC8 uses IPA text for the samples. Leave English and transcriptions alone. */
 @font-face {
-    font-family: "Miluk IPA";
-    src: url("rc5c/MilukIPA-Regular.woff2") format("woff2");
+    font-family: "Miluk RC8";
+    src: url("rc8/MilukGiftSandcrawlerRC8Standard-Regular.woff2") format("woff2");
     font-display: swap;
 }
 .miluk-script {
     display: block;
-    font-family: "Miluk IPA", var(--font-serif);
+    font-family: "Miluk RC8", var(--font-serif);
     font-feature-settings: "rlig" 1, "kern" 1;
     font-synthesis: none;
     font-weight: 400;
@@ -658,3 +658,28 @@ givebutter-widget {
 #font .miluk-links a:first-child:hover { background: var(--gold-light); }
 #font a:focus-visible { outline: 2px solid white; outline-offset: 4px; }
 #font kbd { color: var(--gold-light); font-size: 1em; }
+
+.rc8-lines { text-align: center; white-space: nowrap; line-height: 1.65; }
+.rc8-lines.language { font-size: min(7.6vw, 4.3vh, 3.4rem); padding-bottom: 2rem; }
+.language > span { font-size: 1.65em; }
+.rc8-lines.archive { font-size: clamp(1rem, 5.8vw, 2.15rem); }
+.rc8-lines.signature { font-size: min(8vw, 3.25rem); }
+.story-sample {
+    width: min(100%, 600px);
+    margin: 1.5rem auto 2rem;
+    position: relative;
+    container-type: inline-size;
+    overflow: hidden;
+    border-radius: 8px;
+}
+.story-sample .storybook-image { margin: 0; }
+.story-sample figcaption {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 58%;
+    height: 26%;
+    background: linear-gradient(90deg, #061921 90%, transparent);
+    mask-image: linear-gradient(black 81%, transparent);
+    padding: 2% 0 0 2%;
+}
+.rc8-lines.story-lines { text-align: left; font-size: 3.4cqw; line-height: 1.45; color: #ffda76; }
